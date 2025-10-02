@@ -82,12 +82,12 @@ Our model identified which traditional signs matter most:
 ## Getting Started
 
 ### Quick Start with Google Colab
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tandasi/Ghana-s-Indigenous-Intel/blob/main/I.%20W.%20F.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tandasi/Ghana-indigenous-intel/blob/main/I.%20W.%20F.ipynb)
 
-*Click the badge above to run the notebook directly in Google Colab - no setup required!*
+
 
 ### GitHub Repository
-**Project Repository**: [https://github.com/Tandasi/Ghana-s-Indigenous-Intel](https://github.com/Tandasi/Ghana-s-Indigenous-Intel)
+**Project Repository**: [https://github.com/Tandasi/Ghana-indigenous-intel](https://github.com/Tandasi/Ghana-indigenous-intel)
 
 ### Prerequisites
 ```bash
