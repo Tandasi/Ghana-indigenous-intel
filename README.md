@@ -87,7 +87,7 @@ Our model identified which traditional signs matter most:
 
 
 ### GitHub Repository
-**Project Repository**: [https://github.com/Tandasi/Ghana-indigenous-intel](https://github.com/Tandasi/Ghana-indigenous-intel)
+**Project Repository**: [GitHub](https://github.com/Tandasi/Ghana-indigenous-intel)
 
 ### Prerequisites
 ```bash
